@@ -1,5 +1,7 @@
+
+
 ## Reactive Hooks [(Demo)](https://codesandbox.io/s/clever-keller-863gj)
-The easiest statement management for React, powered by hooks. It has two main features:
+The easiest state management for React, powered by hooks. It has two main features:
 - Directly modify field values
 - Used as a global store, when a field value changes, all components that use it get updated
 
